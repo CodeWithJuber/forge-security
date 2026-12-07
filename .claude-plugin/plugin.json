@@ -1,0 +1,28 @@
+{
+  "name": "forge-security",
+  "version": "0.1.0",
+  "description": "Security skills for AI-assisted work: fixing a vulnerability without breaking legitimate users, rules for an agent people can trust and human-in-the-loop controls. The hook guards are in forge-guards; the change-safety and ai-limits method packs are in forge-method.",
+  "author": {
+    "name": "CodeWithJuber"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/CodeWithJuber/forge-security",
+  "homepage": "https://github.com/CodeWithJuber/forge-security#readme",
+  "keywords": [
+    "forgekit",
+    "security",
+    "secrets",
+    "prompt-injection",
+    "claude-code",
+    "skills"
+  ],
+  "dependencies": [
+    "forge-core"
+  ],
+  "metadata": {
+    "forgekit": {
+      "commit": "87439010eef6218f41a4a0ff7a7ff4d63aa55a33",
+      "treeHash": "b6a7c05431a710e5e147c74f0f8f86ddd31f2a3272b4c3b1c0907690c4f5404e"
+    }
+  }
+}
